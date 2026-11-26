@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presentación · Open Data Comunidad de Madrid · DATAMAD 2026</title>
+<meta name="description" content="Proyecto 40 de DATAMAD 2026. El catálogo de datos abiertos de la Comunidad de Madrid, leído como un periódico.">
+<meta property="og:title" content="Presentación · Open Data Comunidad de Madrid">
+<meta property="og:description" content="Proyecto 40 de DATAMAD 2026. El catálogo de datos abiertos de la Comunidad de Madrid, leído como un periódico.">
+<meta property="og:image" content="https://daninet.net/datamad/splash/1.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{ --rojo:#e1101a; }
+  *{ box-sizing:border-box; }
+  html,body{ height:100%; }
+  body{
+    margin:0; background:#1a0203; overflow:hidden;
+    font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .splash{
+    position:fixed; inset:0; display:block; cursor:pointer;
+    text-decoration:none; color:#fff; overflow:hidden;
+  }
+  .fondo{
+    position:absolute; inset:0;
+    background-image:url("https://daninet.net/datamad/splash/1.jpg");
+    background-size:cover; background-position:center;
+    transform:scale(1.03);
+    transition:transform 6s ease-out;
+  }
+  .splash:hover .fondo{ transform:scale(1.07); }
+
+  .banda{
+    position:absolute; left:0; right:0; bottom:25%;
+    height:clamp(46px,8.8vh,90px);
+    font-size:clamp(30px,5.1vh,55px);
+    background:rgba(225,16,26,.5);
+    display:flex; align-items:center; justify-content:center;
+    color:#fff; font-weight:400; letter-spacing:.18em;
+    box-shadow:0 3px 16px rgba(60,0,0,.38);
+    transition:background .5s ease;
+  }
+  .banda span{ transition:letter-spacing .5s ease; white-space:nowrap; }
+  .splash:hover .banda{ background:rgba(225,16,26,.62); }
+  .splash:hover .banda span{ letter-spacing:.26em; }
+
+  .pie{
+    position:absolute; left:0; right:0; bottom:calc(25% - clamp(34px,5vh,52px));
+    text-align:center; color:#fff; opacity:.82;
+    font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
+    font-size:clamp(11px,1.6vh,14px); letter-spacing:.12em; text-transform:uppercase;
+  }
+  .marca{
+    position:absolute; top:clamp(18px,3.4vh,34px); left:0; right:0;
+    text-align:center; color:#fff; opacity:.9;
+    font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
+    font-size:clamp(10px,1.5vh,13px); letter-spacing:.3em; text-transform:uppercase;
+  }
+  @media (prefers-reduced-motion: reduce){
+    .fondo,.banda,.banda span{ transition-duration:.01s; }
+    .splash:hover .fondo{ transform:scale(1.03); }
+  }
+</style>
+</head>
+<body>
+  <a class="splash"
+     href="https://docs.google.com/presentation/d/e/2PACX-1vSBp4nS7iRyoZZg7L92lLEFsa92yD3g5QzmEAAwlP2IeO16qQlamr3o2jTELuZ8AwnV6jB2WolDmd-D/pub?start=false&amp;loop=true&amp;delayms=3000"
+     target="_blank" rel="noopener"
+     aria-label="Abrir la presentación del proyecto 40 de DATAMAD 2026">
+    <span class="fondo" aria-hidden="true"></span>
+    <span class="marca">DATAMAD 2026 · Proyecto 40</span>
+    <span class="banda"><span>Presentación</span></span>
+    <span class="pie">Open Data Comunidad de Madrid · Daniel García González</span>
+  </a>
+</body>
+</html>
